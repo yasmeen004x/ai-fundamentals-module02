@@ -1,0 +1,11 @@
+ITEM 1: The Sofa That Has Heard It All
+- Description: Comfortable three-seater in grey fabric, great for naps and long chats. The left cushion sags a little and there is a faint coffee stain on one armrest. Buyer arranges transport.
+- Price: 85 JOD
+
+ITEM 2: Winter's Best Friend
+- Description: Gas heater that warms a medium-sized room quickly and works well. Some scratches and a small dent on one side, and one wheel is stiff. Gas cylinder not included.
+- Price: 35 JOD
+
+ITEM 3: The Little Coffee Machine That Could
+- Description: Compact espresso machine that makes a good, strong cup to start your morning. It is a bit noisy, takes a few minutes to heat up, and the drip tray has a small crack.
+- Price: 30 JOD

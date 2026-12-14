@@ -1,0 +1,24 @@
+QUESTION 1
+- Question: A chocolate bar has 6 equal pieces. Lina eats 5 pieces. What fraction of the bar does she eat?
+- AI's answer: 5/6
+- Check: ✅ correct / ❌ wrong → correction:
+
+QUESTION 2
+- Question: A ribbon has 8 equal parts. You paint 4/8 of it. Is that less than 1/2, more than 1/2, or the same as 1/2?
+- AI's answer: The same as 1/2, because 4 is half of 8.
+- Check: ✅ correct / ❌ wrong → correction:
+
+QUESTION 3
+- Question: Sam and Maya have glasses of the same size. Sam fills 3/4 of his glass with juice. Maya fills 5/8 of hers. Who has more juice? Say how you know.
+- AI's answer: Sam has more. 3/4 is the same as 6/8, and 6/8 is bigger than 5/8.
+- Check: ✅ correct / ❌ wrong → correction:
+
+QUESTION 4
+- Question: You have 20 stickers. You give 1/5 of them to your friend. How many stickers do you give?
+- AI's answer: 4 stickers, because 20 shared into 5 equal groups is 4 in each group.
+- Check: ✅ correct / ❌ wrong → correction:
+
+QUESTION 5
+- Question: You water 1/3 of a garden in the morning and 1/6 in the afternoon. What fraction of the garden did you water? Write your answer in sixths.
+- AI's answer: 3/6, because 1/3 is the same as 2/6, and 2/6 + 1/6 = 3/6.
+- Check: ✅ correct / ❌ wrong → correction:
